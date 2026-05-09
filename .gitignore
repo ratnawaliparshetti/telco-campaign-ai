@@ -1,0 +1,22 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Data files (we'll never commit datasets — too big, and licensing varies)
+data/*.csv
+data/*.json
+data/*.parquet
+data/interactions/
+
+# IDE
+.vscode/
+.idea/
+
+# GCP credentials (just in case)
+*.json
+!classifications_day2.json
